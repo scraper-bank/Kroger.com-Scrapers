@@ -1,0 +1,43 @@
+{
+  "appliedFilters": [],
+  "bannerImage": "https://www.kroger.com/android-chrome-512x512.png",
+  "breadcrumbs": [],
+  "categoryId": "18009",
+  "categoryName": "Bakery & Bread",
+  "categoryUrl": "https://www.kroger.com/pl/bakery-bread/18009",
+  "description": "Shop for Bakery & Bread in our Natural & Organic Department at Kroger.  Buy products such as Dave's Killer Bread Plain Awesome Bagels Organic Bagels for in-store pickup, at home delivery, or create your shopping list today.",
+  "pagination": null,
+  "products": [],
+  "subcategories": [
+    {
+      "name": "Digital Coupons",
+      "productCount": null,
+      "url": "https://www.kroger.com/savings/cl/coupons/"
+    },
+    {
+      "name": "Weekly Ad",
+      "productCount": null,
+      "url": "https://www.kroger.com/weeklyad"
+    },
+    {
+      "name": "Our Brands",
+      "productCount": null,
+      "url": "https://www.kroger.com/b/ourbrands"
+    },
+    {
+      "name": "New Arrivals",
+      "productCount": null,
+      "url": "https://www.kroger.com/f/new-arrivals"
+    },
+    {
+      "name": "Meal Planning & Recipes",
+      "productCount": null,
+      "url": "https://www.kroger.com/blog/meal-planning"
+    },
+    {
+      "name": "Store Locator",
+      "productCount": null,
+      "url": "https://www.kroger.com/stores/search"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "breadcrumbs": null,
+  "pagination": null,
+  "products": [],
+  "recommendations": null,
+  "relatedSearches": [
+    {
+      "searchTerm": "Digital Coupons",
+      "url": "https://www.kroger.com/savings/cl/coupons/"
+    },
+    {
+      "searchTerm": "Weekly Ad",
+      "url": "https://www.kroger.com/weeklyad"
+    },
+    {
+      "searchTerm": "Valentine’s Day",
+      "url": "https://www.kroger.com/f/valentines-day-shop"
+    },
+    {
+      "searchTerm": "New Arrivals",
+      "url": "https://www.kroger.com/f/new-arrivals"
+    },
+    {
+      "searchTerm": "Gift Cards",
+      "url": "https://www.kroger.com/o/gift-cards"
+    },
+    {
+      "searchTerm": "Meal Planning & Recipes",
+      "url": "https://www.kroger.com/blog/meal-planning"
+    },
+    {
+      "searchTerm": "Store Locator",
+      "url": "https://www.kroger.com/stores/search"
+    }
+  ],
+  "searchMetadata": {
+    "query": "birthday cakes",
+    "resultsDisplayed": 0,
+    "searchType": "keyword",
+    "searchUrl": "https://www.kroger.com/search?query=birthday cakes",
+    "totalResults": 0
+  },
+  "sponsoredProducts": null
+}

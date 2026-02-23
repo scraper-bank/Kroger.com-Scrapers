@@ -1,0 +1,82 @@
+{
+  "aggregateRating": null,
+  "availability": "in_stock",
+  "brand": null,
+  "category": null,
+  "currency": "USD",
+  "description": "Shop for Fresh Strawberries – 1 LB Clamshell (1 lb) at Kroger. Find quality produce products to add to your Shopping List or order online for Delivery or Pickup.",
+  "features": [],
+  "images": [
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/Facebook-5uYZIQp.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/Instagram-7Fs6g5b.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/Pinterest-3OvoGNC.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/Privacy_link-1xShdsy.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/X-wOPJWPK.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/cdn/images/Youtube-6uThcE1.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/content/v2/binary/image/googleapp2.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/content/v2/binary/image/imagetest2.png"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/content/v2/binary/image/iosapp.svg"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/right/0003338320027"
+    }
+  ],
+  "name": "Fresh Strawberries – 1 LB Clamshell",
+  "preDiscountPrice": null,
+  "price": null,
+  "productId": "0003338320027",
+  "reviews": [],
+  "seller": {
+    "name": "Kroger",
+    "rating": null,
+    "url": null
+  },
+  "serialNumbers": [
+    {
+      "type": "GTIN",
+      "value": "0003338320027"
+    }
+  ],
+  "specifications": [],
+  "url": "https://www.kroger.com/p/fresh-strawberries-1-lb-clamshell/0003338320027",
+  "videos": []
+}

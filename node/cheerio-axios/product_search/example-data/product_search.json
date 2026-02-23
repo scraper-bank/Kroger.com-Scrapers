@@ -1,0 +1,968 @@
+{
+  "breadcrumbs": null,
+  "pagination": null,
+  "products": [
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Mayfield Creamery® Birthday Cake Ice Cream Tub",
+          "url": "https://www.kroger.com/product/images/medium/front/0007524320610"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/mayfield-creamery-birthday-cake-ice-cream-tub/0007524320610?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Vanilla Celebration Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111001532"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-vanilla-celebration-cake/0001111001532?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Little Debbie® Birthday Cakes Vanilla Snack Cakes Multipack",
+          "url": "https://www.kroger.com/product/images/medium/front/0002430004514"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/little-debbie-birthday-cakes-vanilla-snack-cakes-multipack/0002430004514?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Blue with Stripes & Polka Dots Birthday Candles",
+          "url": "https://www.kroger.com/product/images/medium/front/0002146600361"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-blue-with-stripes-polka-dots-birthday-candles/0002146600361?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Goodness Cookies & Creme Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111063042"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-goodness-cookies-creme-cake/0001111063042?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Glitter Yellow 1 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245774"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-glitter-yellow-1-birthday-candle/0060777245774?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Cream Cheese Iced Red Velvet Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018594"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-cream-cheese-iced-red-velvet-cake/0001111018594?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Glitter Blue 1 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245769"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-glitter-blue-1-birthday-candle/0060777245769?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Chocolate Sheet Cake With Chocolate Buttercreme Icing",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018619"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-chocolate-sheet-cake-with-chocolate-buttercreme-icing/0001111018619?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Confetti Sheet Cake With Buttercreme Icing",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018616"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-confetti-sheet-cake-with-buttercreme-icing/0001111018616?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Gliter Purple 1 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245773"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-gliter-purple-1-birthday-candle/0060777245773?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Assorted Colors Spiral Birthday Candles",
+          "url": "https://www.kroger.com/product/images/medium/front/0002146600374"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-assorted-colors-spiral-birthday-candles/0002146600374?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Private Selection® Cream Cheese Iced Red Velvet Four Layer Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111064207"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/private-selection-cream-cheese-iced-red-velvet-four-layer-cake/0001111064207?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Glitter Blue 2 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245777"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-glitter-blue-2-birthday-candle/0060777245777?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Chocolate Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111065270"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-chocolate-cake/0001111065270?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Carvel Chocolate, Vanilla and Crunchies Party Size Ice Cream Cake, Serves 24",
+          "url": "https://www.kroger.com/product/images/medium/front/0001626400602"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/carvel-chocolate-vanilla-and-crunchies-party-size-ice-cream-cake-serves-24/0001626400602?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Glitter Green 2 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245780"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-glitter-green-2-birthday-candle/0060777245780?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Strawberry Crunch Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111064736"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-strawberry-crunch-cake/0001111064736?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Confetti White Iced Double Layer Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018537"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-confetti-white-iced-double-layer-cake/0001111018537?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hostess Cupcakes, Artificially Flavored Strawberry Snack Cakes",
+          "url": "https://www.kroger.com/product/images/medium/front/0088810925661"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/hostess-cupcakes-artificially-flavored-strawberry-snack-cakes/0088810925661?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Little Debbie Big Pack Vanilla Valentine Cakes Multipack",
+          "url": "https://www.kroger.com/product/images/medium/front/0002430004328"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/little-debbie-big-pack-vanilla-valentine-cakes-multipack/0002430004328?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh White Sheet Cake with Rosette Border Buttercreme Icing",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111006361"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-white-sheet-cake-with-rosette-border-buttercreme-icing/0001111006361?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Crafts Glitter Blue 6 Birthday Candle",
+          "url": "https://www.kroger.com/product/images/medium/front/0060777245817"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-crafts-glitter-blue-6-birthday-candle/0060777245817?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hostess Cupcakes, Chocolate Snack Cakes",
+          "url": "https://www.kroger.com/product/images/medium/front/0088810911579"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/hostess-cupcakes-chocolate-snack-cakes/0088810911579?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Chocolate Pudding Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018630"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-chocolate-pudding-cake/0001111018630?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bakery Fresh Strawberry Cream Cheese Icing Sheet Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0001111018615"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/bakery-fresh-strawberry-cream-cheese-icing-sheet-cake/0001111018615?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Danimals Strawberry & Birthday Cake Kids Low Fat Yogurt Smoothies",
+          "url": "https://www.kroger.com/product/images/medium/front/0003663201040"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/danimals-strawberry-birthday-cake-kids-low-fat-yogurt-smoothies/0003663201040?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 0,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "",
+      "category": "",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hostess Zingers Snack Cakes, Artificially Flavored Iced Devil’s Food Cake",
+          "url": "https://www.kroger.com/product/images/medium/front/0088810911058"
+        }
+      ],
+      "name": "",
+      "preDiscountPrice": null,
+      "price": 0,
+      "productId": "",
+      "reviews": [],
+      "seller": {
+        "name": "Kroger",
+        "rating": 0,
+        "url": "https://www.kroger.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.kroger.com/p/hostess-zingers-snack-cakes-artificially-flavored-iced-devil-s-food-cake/0088810911058?fulfillment=PICKUP&searchType=default_search",
+      "videos": []
+    }
+  ],
+  "recommendations": null,
+  "relatedSearches": null,
+  "searchMetadata": {
+    "query": "birthday cakes",
+    "resultsDisplayed": 0,
+    "searchType": "keyword",
+    "searchUrl": "https://www.kroger.com/search",
+    "totalResults": null
+  },
+  "sponsoredProducts": null
+}

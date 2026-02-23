@@ -1,0 +1,214 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 1.97,
+    "worstRating": 1
+  },
+  "availability": "in_stock",
+  "brand": "",
+  "category": "produce",
+  "currency": "USD",
+  "description": "Shop for Fresh Strawberries – 1 LB Clamshell (1 lb) at Kroger. Find quality produce products to add to your Shopping List or order online for Delivery or Pickup.",
+  "features": [],
+  "images": [
+    {
+      "alt_text": "Fresh Strawberries – 1 LB Clamshell Perspective: front",
+      "url": "https://www.kroger.com/product/images/medium/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/right/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/back/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/right/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/right/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/right/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/right/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/left/0003338320027"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0001111004186"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0001111062618"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0003338320038"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0003338320030"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/xlarge/front/0071575620022"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0003338320038"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/front/0003338320038"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0003338320038"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0003338320038"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0003338320030"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/front/0003338320030"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0003338320030"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0003338320030"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0071575620022"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/front/0071575620022"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0071575620022"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0071575620022"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0001111004186"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/front/0001111004186"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0001111004186"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0001111004186"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/large/front/0001111062618"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/medium/front/0001111062618"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/small/front/0001111062618"
+    },
+    {
+      "alt_text": "",
+      "url": "https://www.kroger.com/product/images/thumbnail/front/0001111062618"
+    }
+  ],
+  "name": "Fresh Strawberries – 1 LB Clamshell",
+  "preDiscountPrice": null,
+  "price": null,
+  "productId": "0003338320027",
+  "reviews": [],
+  "seller": {
+    "name": "Kroger",
+    "rating": null,
+    "url": "https://www.kroger.com"
+  },
+  "serialNumbers": [
+    {
+      "type": "GTIN",
+      "value": "0003338320027"
+    }
+  ],
+  "specifications": [],
+  "url": "https://www.kroger.com/p/fresh-strawberries-1-lb-clamshell/0003338320027",
+  "videos": []
+}

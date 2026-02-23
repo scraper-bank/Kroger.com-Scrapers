@@ -1,0 +1,47 @@
+{
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "bestRating": 5,
+    "ratingValue": "1.97",
+    "reviewCount": "513",
+    "worstRating": 1
+  },
+  "availability": "in_stock",
+  "brand": "Kroger",
+  "category": "",
+  "currency": "CAD",
+  "description": "Shop for Fresh Strawberries – 1 LB Clamshell (1 lb) at Kroger. Find quality produce products to add to your Shopping List or order online for Delivery or Pickup.",
+  "features": [],
+  "images": [
+    {
+      "altText": "",
+      "url": "https://www.kroger.com/product/images/large/front/0003338320027"
+    },
+    {
+      "altText": "",
+      "url": "https://www.kroger.com/product/images/large/back/0003338320027"
+    },
+    {
+      "altText": "",
+      "url": "https://www.kroger.com/product/images/large/left/0003338320027"
+    },
+    {
+      "altText": "",
+      "url": "https://www.kroger.com/product/images/large/right/0003338320027"
+    }
+  ],
+  "name": "Fresh Strawberries – 1 LB Clamshell",
+  "preDiscountPrice": null,
+  "price": null,
+  "productId": "",
+  "reviews": [],
+  "seller": {
+    "name": "Kroger",
+    "rating": null,
+    "url": "https://www.kroger.com"
+  },
+  "serialNumbers": [],
+  "specifications": [],
+  "url": "https://www.kroger.com/p/fresh-strawberries-1-lb-clamshell/0003338320027",
+  "videos": []
+}

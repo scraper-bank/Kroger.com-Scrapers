@@ -1,0 +1,90 @@
+{
+  "appliedFilters": null,
+  "bannerImage": null,
+  "breadcrumbs": null,
+  "categoryId": "18009",
+  "categoryName": "Bakery & Bread",
+  "categoryUrl": "https://www.kroger.com/pl/bakery-bread/18009",
+  "description": "Shop for Bakery & Bread in our Natural & Organic Department at Kroger.  Buy products such as Dave's Killer Bread Plain Awesome Bagels Organic Bagels for in-store pickup, at home delivery, or create your shopping list today.",
+  "pagination": {
+    "currentPage": 1,
+    "nextPageUrl": null,
+    "prevPageUrl": null,
+    "resultsPerPage": null,
+    "totalPages": null,
+    "totalResults": null
+  },
+  "products": null,
+  "subcategories": [
+    {
+      "name": "Digital Coupons",
+      "productCount": null,
+      "url": "https://www.kroger.com/savings/cl/coupons/"
+    },
+    {
+      "name": "Digital Coupons",
+      "productCount": null,
+      "url": "https://www.kroger.com/savings/cl/coupons/"
+    },
+    {
+      "name": "Weekly Ad",
+      "productCount": null,
+      "url": "https://www.kroger.com/weeklyad"
+    },
+    {
+      "name": "Weekly Ad",
+      "productCount": null,
+      "url": "https://www.kroger.com/weeklyad"
+    },
+    {
+      "name": "Valentine’s Day",
+      "productCount": null,
+      "url": "https://www.kroger.com/f/valentines-day-shop"
+    },
+    {
+      "name": "Valentine’s Day",
+      "productCount": null,
+      "url": "https://www.kroger.com/f/valentines-day-shop"
+    },
+    {
+      "name": "New Arrivals",
+      "productCount": null,
+      "url": "https://www.kroger.com/f/new-arrivals"
+    },
+    {
+      "name": "New Arrivals",
+      "productCount": null,
+      "url": "https://www.kroger.com/f/new-arrivals"
+    },
+    {
+      "name": "Gift Cards",
+      "productCount": null,
+      "url": "https://www.kroger.com/o/gift-cards"
+    },
+    {
+      "name": "Gift Cards",
+      "productCount": null,
+      "url": "https://www.kroger.com/o/gift-cards"
+    },
+    {
+      "name": "Meal Planning & Recipes",
+      "productCount": null,
+      "url": "https://www.kroger.com/blog/meal-planning"
+    },
+    {
+      "name": "Meal Planning & Recipes",
+      "productCount": null,
+      "url": "https://www.kroger.com/blog/meal-planning"
+    },
+    {
+      "name": "Store Locator",
+      "productCount": null,
+      "url": "https://www.kroger.com/stores/search"
+    },
+    {
+      "name": "Store Locator",
+      "productCount": null,
+      "url": "https://www.kroger.com/stores/search"
+    }
+  ]
+}

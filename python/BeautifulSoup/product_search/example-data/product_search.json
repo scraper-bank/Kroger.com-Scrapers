@@ -1,0 +1,30 @@
+{
+  "breadcrumbs": null,
+  "pagination": null,
+  "products": [
+    {
+      "brand": "",
+      "name": "Home",
+      "price": 0,
+      "productId": "",
+      "url": ""
+    },
+    {
+      "brand": "",
+      "name": "Search: birthday cakes",
+      "price": 0,
+      "productId": "",
+      "url": ""
+    }
+  ],
+  "recommendations": null,
+  "relatedSearches": null,
+  "searchMetadata": {
+    "query": "birthday cakes",
+    "resultsDisplayed": 0,
+    "searchType": "keyword",
+    "searchUrl": "https://www.kroger.com/search?query=birthday%20cakes&searchType=default_search",
+    "totalResults": null
+  },
+  "sponsoredProducts": null
+}
